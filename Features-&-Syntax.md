@@ -36,11 +36,14 @@ The supported primitive types are:
 * string
 
 You can also declare a variable without a predefined type as `var`
-var types are weakly typed and do not have to reference a primitive type. Under the hood, they are objects, and can point to any object type.
+
+Var types are weakly typed and do not have to reference a primitive type. Under the hood, they are objects, and can point to any object type.
+
+`var x = 1`
 
 ### Arrays
 
-Arrays are declared by putting brackets after a variable declaration's type. The array bounds must be specified at "compile" time, and cannot be changed while the script is running.
+Arrays are declared by putting brackets after a variable declaration's type. The array bounds must be specified at "compile" time, and cannot be changed while the script is running. The array size must be defined by a numeric constant
 
 `int[10] arr; \\ valid array declaration`
 
