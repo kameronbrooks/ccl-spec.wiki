@@ -7,11 +7,19 @@ Most of the supported operators should be familiar, as they are the same as most
 
 ### Unary
 
-`-x` Negate
+`-x` Numeric Negate
 
-`!x` Not (Bool)
+`!x` Boolean Negate (Not)
 
-### Binary Arithmetic 
+_(implicit increment and decrement by 1, not supported)_
+```c
+++x // Not supported
+x++ // Not supported
+--x // Not supported
+x-- // Not supported
+```
+
+### Arithmetic 
 
 ```x + y``` Addition
 
@@ -23,11 +31,27 @@ Most of the supported operators should be familiar, as they are the same as most
 
 ```x ** y``` Exponent (x to the y power)
 
+```x % y``` Modulo (the remainder of x / y)
+
 ### Logic
 
 ```x && y``` And
 
 ```x || y``` Or
+
+### Comparison
+
+```x == y``` Equals
+
+```x != y``` Not Equals
+
+```x > y``` Greater Than
+
+```x < y``` Less Than
+
+```x >= y``` Greater Than or Equal To
+
+```x <= y``` Less Than or Equal To
 
 ### Assignment
 
@@ -35,19 +59,27 @@ Most of the supported operators should be familiar, as they are the same as most
 ```x = y``` Assign
 
 ```x += y``` Increment and Assign
-_(x = x+y)_
+_(x = x + y)_
 
 ```x -= y``` Decrement and Assign
-_(x = x-y)_
+_(x = x - y)_
 
-_(implicit increment and decrement by 1, not supported)_
-```c
-++x // Not supported
-x++ // Not supported
---x // Not supported
-x-- // Not supported
-```
+```x *= y``` Multiply and Assign
+_(x = x * y)_
 
+```x /= y``` Divide and Assign
+_(x = x / y)_
+
+
+### Member Access
+
+```y.x``` Member Access  
+
+_(access the property or method 'x' on object 'y')_
+
+```y?.x``` Null Conditional Member Access
+
+_access the property or method 'x' on object 'y' if x exists and is not null. If conditions are not met, the statement is aborted without throwing an exception._
 
 ## Variables
 
