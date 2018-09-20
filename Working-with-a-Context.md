@@ -1,0 +1,17 @@
+# Working with a Context(0.5.1)
+
+## What is a context?
+
+The context is interface between your application and your run-time script. The context provides the functionality that you want your scripts to be able to have. It is basically an object that has properties and methods that you want to leverage in your script. The context object's properties and methods are accessed as part of the global scope alongside global variables that your script declares. The context is passed in at execution time and the script operates on it.
+
+CCL is pretty useless without a context. CCL is designed to not really be able to do much without a context to operate on. What your script can do really is defined by what context it is operating on. This principal provides flexibility and security.  
+
+### Flexibility
+
+CCL can do what ever you want it to do based on the context you pass in.
+
+### Security
+
+CCL can **only** do what you want it to based on the context you pass in. 
+
+The very nature of CCL is dangerous because your application is running code that is passed in from elsewhere. The code is untrusted and could be malicious. 
