@@ -11,17 +11,43 @@ Most of the supported operators should be familiar, as they are the same as most
 
 `!x` Not (Bool)
 
-### Binary
+### Binary Arithmetic 
 
-`x + y` Addition
+```x + y``` Addition
 
-`x - y` Subtraction
+```x - y``` Subtraction
 
-`x * y` Multiplication
+```x * y``` Multiplication
 
-`x / y` Division
+```x / y``` Division
 
-`x ** y` Exponent (x to the y power)
+```x ** y``` Exponent (x to the y power)
+
+### Logic
+
+```x && y``` And
+
+```x || y``` Or
+
+### Assignment
+
+
+```x = y``` Assign
+
+```x += y``` Increment and Assign
+_(x = x+y)_
+
+```x -= y``` Decrement and Assign
+_(x = x-y)_
+
+_(implicit increment and decrement by 1, not supported)_
+```c
+++x // Not supported
+x++ // Not supported
+--x // Not supported
+x-- // Not supported
+```
+
 
 ## Variables
 
@@ -63,6 +89,13 @@ If a number literal has a radix point than it is treated as a float, otherwise i
 1.2 // float
 ```
 
+**Strings**
+Strings must be surrounded by double quotes, not single quotes
+```c
+"string"
+"this is a string"
+```
+
 ### Arrays
 
 Arrays are declared by putting brackets after a variable declaration's type. The array bounds must be specified at "compile" time, and cannot be changed while the script is running. The array size must be defined by a numeric constant
@@ -89,23 +122,23 @@ Control logic is mostly the same as C
 ```c
 // if
 if(x == 1) {
-   doSomething();
+   //...
 }
 
 // if else
 if(x == 1) {
-   doSomething();
+   //...
 } else {
-   doSomethingElse();
+   //...
 }
 
 // if else if else
 if(x == 1) {
-   doSomething();
+   //...
 } else if(x == 2) {
-   doSomething(2);
+   //...
 } else {
-   doSomethingElse();
+   //...
 }
 ```
 
@@ -113,13 +146,21 @@ if(x == 1) {
 
 ```c
 while(true) {
-    doSomething();
+    //...
 }
 ```
+### Do-While
+
+Not yet supported
 
 ### For
 
 ```c
 for(int i = 0; i < x; i += 1) {
-   doSomething();
+   //...
 }
+```
+
+## Foreach/For-In/For-of
+
+Not supported
