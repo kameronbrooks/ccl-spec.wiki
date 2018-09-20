@@ -37,22 +37,89 @@ The supported primitive types are:
 
 You can also declare a variable without a predefined type as `var`
 
-Var types are weakly typed and do not have to reference a primitive type. Under the hood, they are objects, and can point to any object type.
+Var types are weakly typed and can reference primitive, object, and array types. Under the hood, they are objects, and can point to any object type.
 
 `var x = 1`
+
+### Literals
+
+**Boolean**
+Booleans are lower case, like C
+
+```
+true
+false
+````
+
+**Numbers**
+Integers and floats are supported. Doubles and longs are not supported_(yet..)_
+
+If a number literal has a radix point than it is treated as a float, otherwise it is an int
+
+```c
+0   // int
+0.0 // float
+1   // int 
+1.2 // float
+```
 
 ### Arrays
 
 Arrays are declared by putting brackets after a variable declaration's type. The array bounds must be specified at "compile" time, and cannot be changed while the script is running. The array size must be defined by a numeric constant
 
-`int[10] arr; \\ valid array declaration`
+**Valid Array Declaration**
+```c
+int[10] arr;
+string[100] arr2;
+```
 
-`string[100] arr2; \\ valid array declaration` 
-
-`int arr[10]; \\ invalid array declaration` 
-
-`int[] arr = new int[10]; \\ invalid array declaration`
-
-
+**Invalid Array Declarations**
+```c
+int arr[10];
+int[] arr = new int[10];
+```
 
 
+## Control Logic
+
+Control logic is mostly the same as C
+
+### If
+
+```c
+// if
+if(x == 1) {
+   doSomething();
+}
+
+// if else
+if(x == 1) {
+   doSomething();
+} else {
+   doSomethingElse();
+}
+
+if else if else
+if(x == 1) {
+   doSomething();
+} else if(x == 2) {
+   doSomething(2);
+} else {
+   doSomethingElse();
+}
+```
+
+### While
+
+```c
+while(true) {
+    doSomething();
+}
+```
+
+### For
+
+```c
+for(int i = 0; i < x; i += 1) {
+   doSomething();
+}
