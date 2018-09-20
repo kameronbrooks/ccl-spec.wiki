@@ -99,7 +99,7 @@ if(x == 1) {
    doSomethingElse();
 }
 
-if else if else
+// if else if else
 if(x == 1) {
    doSomething();
 } else if(x == 2) {
