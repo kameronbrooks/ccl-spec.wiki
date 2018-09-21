@@ -7,7 +7,7 @@ CCL(Contextual C-like Language) is a programming language that resembles the C l
 
 ## What is the Syntax?
 
-It is very similar to C. The features and syntax guide is here
+It is very similar to C. The features and syntax guide is [here](https://github.com/kameronbrooks/ccl-spec/wiki/Features-&-Syntax)
 
 ## What is the Purpose of CCL?
 
