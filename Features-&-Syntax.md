@@ -136,6 +136,7 @@ Arrays are declared by putting brackets after a variable declaration's type. The
 ```c
 int[10] arr;
 string[100] arr2;
+int[4] arr3 = [0, 1, 2, 3];
 ```
 
 **Invalid Array Declarations**
@@ -143,7 +144,12 @@ string[100] arr2;
 int arr[10];
 int[] arr = new int[10];
 ```
-
+**Array Literals**
+```javascript
+[0,1,2,3] // int array
+[0.0,1.1,2.2,3.3] // float array
+["hello", "world"] // string array
+```
 
 ## Control Logic
 
