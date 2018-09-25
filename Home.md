@@ -18,17 +18,22 @@ CCL was designed to be used with Unity games and applications. CCL provides a wa
 The basic idea behind CCL is that it is driven by a predefined [**"Context"**](https://github.com/kameronbrooks/ccl-spec/wiki/Working-with-a-Context). 
 Before a CCL script is run, a Context object is passed to the CCL Interpreter/Runner. The context defines the interface that is required for the script to interact with your application. CCL can act on the provided object to get data in and out of the application. 
 
-A CCL file or CCL script can be loaded while the game/application is running. The application can then parse and interpret the code. 
+A CCL file or CCL script can be loaded while the game/application is running. The application can then compile the code into a delegate or it can interpret and execute the code at execution time.
 
+## The Future of CCL
 
-## What is the future of CCL and the C# CCL Engine?
+The goals for CCL are to improve performance of compiled code. There will be compiler optimizations that make the compiled code faster at execution time. The interface between CCL and the Context object is reliant on reflection, which can be 1000 times slower than a member access operation. This can make context interactions slow. I will be implementing performance improvements in this area. 
 
-At the moment, the C# CCL Engine interprets the script at execution time. It is also heavily reliant on Reflection. To support flexiblity, the engine must also perform a lot of safety checks, boxing/unboxing, and casts. For these reasons, CCL is not good for complex, data-intensive tasks or in time critical code.
+## Pros and Cons
 
+### Pros
 
-Eventually, the goal is for this engine to be able to "compile" the script before execution time, and then execute a concise set of instructions.
+* Run dynamic code
+* Insert functionality into an application after it is already released
+* Familiar style as C
 
+### Cons
 
-
-
-# 
+* Compiled CCL is about 35-150 times slower than executing C# code
+* Interpreted CCL is about 500-1000 times slower than executing C# code _(not recommended)_
+* Heavy reliance on reflection _(causes slowness)_
