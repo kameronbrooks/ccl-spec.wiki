@@ -11,7 +11,7 @@ It is very similar to C. The features and syntax guide is [here](https://github.
 
 ## What is the Purpose of CCL?
 
-CCL was designed to be used with Unity games and applications. CCL provides a way to run script that is defined or loaded at run-time. With CCL, additional functionality can be added to your project after it is already released. There are a few reasons that a developer may want to do this. I will expand upon this concept here.
+CCL was designed to be used with Unity games and applications. CCL provides a way to run script that is defined or loaded at run-time. With CCL, additional functionality can be added to your project after it is already released. There are a few reasons that a developer may want to do this. I will expand upon this concept [here](https://github.com/kameronbrooks/ccl-spec/wiki/Purpose-&-Objective).
 
 ## How does it work?
 
