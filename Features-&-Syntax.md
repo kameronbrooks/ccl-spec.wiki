@@ -122,10 +122,10 @@ If a number literal has a radix point than it is treated as a float, otherwise i
 ```
 
 **Strings**
-Strings must be surrounded by double quotes, not single quotes
-```c
+Strings can be surrounded with double or single quotes
+```javascript
 "string"
-"this is a string"
+'this is a string'
 ```
 
 ### Arrays
