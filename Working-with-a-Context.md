@@ -15,3 +15,39 @@ CCL can do what ever you want it to do based on the context you pass in.
 CCL can **only** do what you want it to do based on the context you pass in. 
 
 The very nature of CCL is dangerous because your application is running code that is passed in from elsewhere. The code is untrusted and could be malicious. Since that could be the case, you can limit the amount of influence that a ccl script has by only exposing functions and properties in your application that you feel are safe.
+
+### How to Pass a Context to CCL?
+
+First, create a new class:
+```c#
+class MyContext {
+   int _member1;               // private member variable
+   public int member1 {        // public property
+      get {
+         return _member1;
+      }
+      set {
+         _member1 = value;
+      }
+   }
+   public string PrintData() {  // public method
+      return member1.ToString();
+   }
+}
+```
+
+Compile the script and create a compiled script
+
+```c#
+Compiler compiler = new Compiler(tokens);
+CompiledScript compiledScript = compiler.compile();
+
+// Create a new instance of your custom context object
+MyContext context = new MyContext();
+
+// Pass it in to the script with the SetContext method
+compiledScript.SetContext(context);
+
+// Call the compiled function
+compiledScript.function();
+```
