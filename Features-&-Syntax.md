@@ -99,6 +99,39 @@ Var types are weakly typed and can reference primitive, object, and array types.
 
 `var x = 1`
 
+### Casting
+You can cast objects and primitives to other primitive types
+
+```c
+int x = (int)1.1;     //int
+float y = (float)x;   //float
+int w = (int)"123";   //int
+bool z = (bool)1.1;   //bool
+```
+
+variables that do not have a type that can be determined at "compile" time, must be cast to appropriate types in order to work correctly. If `vec.x` is passed in via the context, its type cannot be known at "compile" time. Often, the reference type can be inferred by the context. For example:
+
+```c
+return 1 + vec.x;    // implicit cast, 1 is an int so it is assumed that vec.x is an int
+```
+
+But imagine this scenario, what type is the expression?
+
+```c
+return vec.x + vec.x;           // error: ambiguous, the type of vec.x is not known at "compile" time
+
+return (int)vec.x + (int)vec.x; // ok! explicitly cast to int
+```
+
+Implicit casting will work, if the actual object that the reference points to matches the correct datatype. You cannot implicitly cast to a different type, that will result in a runtime invalid cast error.
+For example, if `vec.x` is a float
+
+```c
+return "hello " + vec.x;         // invalid cast error, the compiler assumes that vec.x is a string
+
+return "hello" + (string)vec.x; // Ok! explicit cast to type
+```
+
 ### Literals
 
 **Boolean**
