@@ -38,7 +38,9 @@ When using Reflection, the most time consuming part seems to be calling function
 
 There are a few major drawbacks to these approaches:
 
-For both approaches, you must know the delegate type ahead of time. The only way you can get away without using invoke is if you can cast the function to the correct type. So the type must be known before hand. This can be achieved by looking up a function type in a dictionary of predefined function types that are likely to be used and calling its respective cast. All the normal primitive types are stored in the look up table, like:
+First issue, the process of creating an instance delegate and caching it takes more time than just invoking the method... so if you are only going to call the method less than thrice, it is not worth caching it.
+
+Second, for both approaches, you must know the delegate type ahead of time. The only way you can get away without using invoke is if you can cast the function to the correct type. So the type must be known before hand. This can be achieved by looking up a function type in a dictionary of predefined function types that are likely to be used and calling its respective cast. All the normal primitive types are stored in the look up table, like:
 ```c#
 Action<>
 Action<bool>
@@ -77,3 +79,34 @@ class DemoContext {
 ```
 
 This can be a workaround for the closed delegate method(#1), but what about the open delegate technique?
+
+Open delegates are even trickier because to create the open delegate you have to know the method signature and calling type from the start. That is a real problem when dealing with methods of context objects because your context is defined by you. Since the type is created by you, I cannot bake it into the lookup table that ships with the engine. 
+
+So how is it possible to take advantage of this performance increase at all?
+
+The CCL Engine provides a way to insert new function types into the lookup table before compilation. This technique can increase your performance dramatically, but it does mean that you have to do more setup. 
+
+Add the required method signatures before compilation time by calling:
+```c
+// This will register the signature type
+FunctionTypeLibrary.Add(Type t, Func<object, object[], object> handler);
+```
+
+Example, 
+
+```c
+// This will register the signature type
+FunctionTypeLibrary.Add(
+   typeof(Func<MyContext,int,MyMemberClass>),
+   (object func, object[] args) => { 
+      return ((Func<MyContext,int,MyMemberClass>)func)((MyContext)args[0], (int)args[1]);
+   }
+
+);
+```
+
+**This just took a dark and scary turn, what just happened?**
+
+I didn't say that it was pretty, but it is fast. 
+
+So what did I just do? I added a lambda function to the library that casts the supplied function(arg 1) and calls it using the specified signature and passes in the arguments to the recast function called inside the lambda.
