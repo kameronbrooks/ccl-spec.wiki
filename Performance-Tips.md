@@ -55,7 +55,7 @@ etc...
 
 If a function type is not in the table, then it cannot be called using this trick and must be called with `Invoke` _(which is slow)_
 
-What that means is that functions that are not primitive types or objects, cannot be known ahead of time and thus cannot take advantage of this performance increase. A method of type `Func<int,MyClass1>` will not be found in the lookup table, and must be called with `Invoke`. The CCL engine does support methods of type `Func<object,object>`, so if you make the method signature match that and then cast the objects to the appropriate type from within the function, you can take advantage of this performance increase.
+What that means is that functions that are not primitive types or generic object class, cannot be known ahead of time and thus cannot take advantage of this performance increase. A method of type `Func<int,MyClass1>` will not be found in the lookup table, and must be called with `Invoke`. The CCL engine does support methods of type `Func<object,object>`, so if you make the method signature match that and then cast the objects to the appropriate type from within the function, you can take advantage of this performance increase.
 
 For example,
 ```c
