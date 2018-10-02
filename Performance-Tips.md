@@ -109,4 +109,4 @@ FunctionTypeLibrary.Add(
 
 I didn't say that it was pretty, but it is fast. 
 
-So what did I just do? I added a lambda function to the library that casts the supplied function(arg 1) and calls it using the specified signature and passes in the arguments to the recast function called inside the lambda.
+So what did I just do? I added a lambda function to the library that casts the supplied function `func` and calls it using the specified signature and passes in the arguments `args` to the recast function called inside the lambda.
