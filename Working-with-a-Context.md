@@ -36,7 +36,7 @@ class MyContext {
 }
 ```
 
-Compile the script and create a compiled script
+Compile the script, pass in the context, and call the compiled function
 
 ```c#
 Compiler compiler = new Compiler(tokens);
