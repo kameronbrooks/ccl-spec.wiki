@@ -1,6 +1,11 @@
 # Features & Syntax (0.5.1)
 
-CCL is based on the C family of languages. As it is not intended to be a complete standalone language, it is lacking a few features that come built in to most modern programming languages.
+CCL is based on the C family of languages. As it is not intended to be a complete standalone language, it is lacking a few features that come built in to most modern programming languages. 
+
+It is object-oriented, but you cannot define or create new objects with CCL alone. 
+
+You can pass methods in from the context, but you cannot create new functions with CCL. 
+
 
 ## Operators
 Most of the supported operators should be familiar, as they are the same as most popular languages 
