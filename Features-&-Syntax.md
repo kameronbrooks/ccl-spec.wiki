@@ -184,7 +184,10 @@ int[] arr = new int[10];
 ["hello", "world"] // string array
 ```
 
-_Side Note: Why did I choose to use `[]` instead of `{}` for array literals? This is one think that I like about javascript, so I decided to incorporate that syntax into this language. And it is also easier, as curly braces have several uses already. I did not want to have the compiler have to figure out if it was supposed to be a new block scope or the beginning of an array literal..._
+_Side Note: Why did I choose to use `[]` instead of `{}` for array literals?_
+
+_This is one thing that I like about javascript syntax, so I decided to incorporate that syntax into this language. And it is also easier, as curly braces have several uses already. I did not want to have the compiler have to figure out if it was supposed to be a new block scope or the beginning of an array literal..._
+
 ## Control Logic
 
 Control logic is mostly the same as C
