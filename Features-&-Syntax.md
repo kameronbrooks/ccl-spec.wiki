@@ -179,8 +179,8 @@ int[] arr = new int[10];
 ```
 **Array Literals**
 ```javascript
-[0,1,2,3] // int array
-[0.0,1.1,2.2,3.3] // float array
+[0, 1, 2, 3] // int array
+[0.0, 1.1, 2.2, 3.3] // float array
 ["hello", "world"] // string array
 ```
 
@@ -194,7 +194,7 @@ Control logic is mostly the same as C
 
 ### If
 
-```c
+```c#
 // if
 if(x == 1) {
    //...
@@ -214,6 +214,16 @@ if(x == 1) {
    //...
 } else {
    //...
+}
+```
+
+_An else statement can technically be followed by a different statement, which could lead to interesting things like:_
+
+```c# 
+if(arr == null) {
+   print("arr is null");
+} else for(int i = 0; i < arr.length; i += 1) {
+   print("array element!");
 }
 ```
 
