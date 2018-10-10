@@ -1,7 +1,7 @@
 ## Speed
 The speed of your CCL script depends on a few factors. There are may performance tricks and optimizations in the compiler that make the scripts run as fast as possible. The performance of compiled ccl code is 20x to 150x slower than that of straight c# code. That sounds bad, but it is actually pretty fast compared to straight vanilla c# reflection which can be 500x to 1000x slower than straight C#.
 
-With that being said, the CCL engine still runs on Reflection, and even with all the optimizations that will still be the slowest part of your program. 
+With that being said, the CCL engine still runs on Reflection, and even with all the optimizations, reflection will still be the slowest part of your program. 
 
 ### How to avoid Reflection
 
@@ -24,7 +24,11 @@ for(int i=0; i < 100; i += 1) {
 vec.x = x;
 ```
 
-This is not always the case, delegate caching can sometimes make function calls and member access faster _(I will dive into this more in the next section)_
+This is not always the case, delegate and method caching can sometimes make function calls and member access faster _(I will dive into this more in the next section)_
+
+### Method Caching
+
+When your code tries to access a member of an object, CCL has to use reflection to find that member on the object. There is some overhead associated with that search. What CCL then does, is cache that method in a table in case it needs to be used again. If the method, property, or field of that object type needs to be accessed again, it will be loaded from the lookup table instead of using Reflection. Once the member is cached, there is a sizable performance boost. This performance increase is especially dramatic when the member is used in a loop. 
 
 ### Delegate Caching
 
