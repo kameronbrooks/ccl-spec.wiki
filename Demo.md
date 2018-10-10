@@ -11,7 +11,7 @@ class ApplicationContext: MonoBehaviour {
    
    // Sets the background color of the bgImage object
    void SetBackgroundColor(float x, float y, float z) {
-      _bgImage.color = col;
+      _bgImage.color = new Color(x,y,z);
    }
 
    DateTime GetDateTime() {
