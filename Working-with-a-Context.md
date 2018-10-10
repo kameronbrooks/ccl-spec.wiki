@@ -51,3 +51,19 @@ compiledScript.SetContext(context);
 // Call the compiled function
 compiledScript.function();
 ```
+
+### How to Pass Data into a Script?
+
+You can pass variable values in to the script by using the `SetVariable` method of the `CompiledScript` class. This is useful for passing data directly in from the application to the script as a global variable. For this to work, a global variable must exist in the script with the specified identifier.
+
+```c#
+// set the global variable v to 100
+compiledScript.SetVariable("v", 100);
+
+// set the global variable col to a new Color object
+compiledScript.SetVariable("col", new Color(1,1,1));
+
+// set the global variable func to a new delegate
+compiledScript.SetVariable("func" , (Func<object>)(() => { return "lambda"; }));
+
+``
