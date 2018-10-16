@@ -79,9 +79,9 @@ _(x = x / y)_
 
 ```x[y]``` Array Access
 
-```x ^ arr``` In-Set (return true if array contains element) _New*_
+```x :: arr``` In-Set (return true if array contains element) _New*_
 
-```x !^ arr``` Not-In-Set (return false if array contains element) _New*_
+```x !:: arr``` Not-In-Set (return false if array contains element) _New*_
 
 ### Member Access
 
