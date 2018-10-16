@@ -22,6 +22,8 @@ A CCL file or CCL script can be loaded while the game/application is running. Th
 
 ## The Future of CCL
 
+[Roadmap](https://github.com/kameronbrooks/ccl-spec/wiki/Roadmap)
+
 The goals for CCL are to improve performance of compiled code. There will be compiler optimizations that make the compiled code faster at execution time. The interface between CCL and the Context object is reliant on reflection, which can be 1000 times slower than a member access operation. This can make context interactions slow. I will be implementing performance improvements in this area. 
 
 Eventually, the goal would be to push the limits of execution speed of dynamically added code and get execution times closer to native C#. Possible approaches to solve this problem could include compiling to intermediate language...that is just speculation at this point though.
