@@ -46,14 +46,11 @@ x-- // Not supported
 
 ### Bitwise
 
-```c#
-x & y``` Bitwise And
+```x & y``` Bitwise And
 
-```c#
-x | y``` Bitwise Or
+```x | y``` Bitwise Or
 
-```c#
-x ^ y``` Bitwise XOr
+```x ^ y``` Bitwise XOr
 
 ### Comparison
 
