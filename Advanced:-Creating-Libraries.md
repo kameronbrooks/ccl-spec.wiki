@@ -100,3 +100,31 @@ public class IntVector2Lib {
 }
 ```
 
+**Now we have a custom type.** When the library is loaded into the CCL assembly, all Sub-Types that implement the TypeDef class are added to the assembly. The type must specify how it behaves in the script. Each custom TypeDef must specify a default constructor, a Cast to Generic Function, a name, a type, and other cast functions to cast other objects to this type.
+
+**Great, we have the custom type IntVector2 in our CCL assembly. What now?**
+
+Now, lets create custom operators that operate on that type. 
+
+We are going to create a Unary Operation and a Binary Operation. To do this, we will be using C# Attributes. Look at the syntax for creating a Unary Operation
+```c#
+[UnaryOperator(System.Type, Token.Type)]
+public static object Function(object arg0, CompilerData cdata) {
+   // ...
+}
+```
+
+Lets examine this.
+
+I created a static method in the IntVector2Lib class that has the signature `object func(object, CompilerData)` . Unary Operations must follow that format to be accepted as the correct delegate type. Above the method, there is a `[UnaryOperator()]` attribute. The UnaryOperator attribute takes 2 arguments, the first is a `System.Type` indicating the type that the operator operates on. The second, is a `Token.Type` argument that indicates which type of token invokes this operator. 
+
+Look at the syntax for creating a Binary Operation
+```c#
+[BinaryOperator(System.Type, Token.Type, System.Type)]
+public static object Function(object arg0, object arg1, CompilerData cdata) {
+   // ...
+}
+```
+
+It is the same as the UnaryOperator but the attribute is `BinaryOperator`. The `BinaryOperator` attribute takes an extra `System.Type` argument at the end. Again, the method must be static and the signature must be `object func(object, object, CompilerData)`.
+
