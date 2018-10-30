@@ -1,4 +1,4 @@
-# Features & Syntax (0.5.1)
+# Features & Syntax (0.8.2)
 
 CCL is based on the C family of languages. As it is not intended to be a complete standalone language, it is lacking a few features that come built in to most modern programming languages. 
 
@@ -43,6 +43,17 @@ x-- // Not supported
 ```x && y``` And
 
 ```x || y``` Or
+
+### Bitwise
+
+```c#
+x & y``` Bitwise And
+
+```c#
+x | y``` Bitwise Or
+
+```c#
+x ^ y``` Bitwise XOr
 
 ### Comparison
 
@@ -121,29 +132,6 @@ int w = (int)"123";   //int
 bool z = (bool)1.1;   //bool
 ```
 
-variables that do not have a type that can be determined at "compile" time, must be cast to appropriate types in order to work correctly. If `vec.x` is passed in via the context, its type cannot be known at "compile" time. Often, the reference type can be inferred by the context. For example:
-
-```c
-return 1 + vec.x;    // implicit cast, 1 is an int so it is assumed that vec.x is an int
-```
-
-But imagine this scenario, what type is the expression?
-
-```c
-return vec.x + vec.x;           // error: ambiguous, the type of vec.x is not known at "compile" time
-
-return (int)vec.x + (int)vec.x; // ok! explicitly cast to int
-```
-
-Implicit casting will work, if the actual object that the reference points to matches the correct datatype. You cannot implicitly cast to a different type, that will result in a runtime invalid cast error.
-For example, if `vec.x` is a float
-
-```c
-return "hello " + vec.x;         // invalid cast error, the compiler assumes that vec.x is a string
-
-return "hello" + (string)vec.x; // Ok! explicit cast to type
-```
-
 ### Literals
 
 **Boolean**
@@ -164,6 +152,13 @@ If a number literal has a radix point than it is treated as a float, otherwise i
 0.0 // float
 1   // int 
 1.2 // float
+```
+
+ints can also be represented in hex
+```c
+0x00 // int (0)
+0x0F // int (15)
+0xFF // int (255)
 ```
 
 **Strings**
