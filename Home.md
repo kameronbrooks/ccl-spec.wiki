@@ -16,7 +16,7 @@ CCL was designed to be used with Unity games and applications. CCL provides a wa
 ## How does it work?
 
 The basic idea behind CCL is that it is driven by a predefined [**"Context"**](https://github.com/kameronbrooks/ccl-spec/wiki/Working-with-a-Context). 
-Before a CCL script is run, a Context object is passed to the CCL Interpreter/Runner. The context defines the interface that is required for the script to interact with your application. CCL can act on the provided object to get data in and out of the application. 
+Before a CCL script is run, a Context object is passed to the CCL script. The context defines the interface that is required for the script to interact with your application. CCL can act on the provided object to get data in and out of the application. 
 
 A CCL file or CCL script can be loaded while the game/application is running. The application can then compile the code into a delegate or it can interpret and execute the code at execution time.
 
@@ -34,10 +34,10 @@ Eventually, the goal would be to push the limits of execution speed of dynamical
 
 * Run dynamic code
 * Insert functionality into an application after it is already released
-* Familiar style as C
+* Familiar style as C/javascript
 
 ### Cons
 
 * Compiled CCL is about 35-150 times slower than executing C# code
-* Interpreted CCL is about 500-1000 times slower than executing C# code _(not recommended)_
+* Interpreted CCL is about 500-1000 times slower than executing C# code _(no longer supported)_
 * Heavy reliance on reflection _(causes slowness)_
