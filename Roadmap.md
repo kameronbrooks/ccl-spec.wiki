@@ -5,14 +5,14 @@
 * Context compatibility headers
    * Specify the name of the context data type at at the head of the CCL file 
 * Support for sbyte datatypes 
-* Bitwise operators **(Done)**
+* Bitwise operators **(Done 10/18)**
    * Bitwise And `&`
    * Bitwise Or `|`
    * Bitwise XOr `^`
    * Bitwise Not `~`
    * Left Shift `<<`
    * Right Shift `>>`
-* Hex literals for sbyte, int **(Done)**
+* Hex literals for sbyte, int **(Done 10/18)**
    * 0xFF = (sbyte)
    * 0xFFFF = (int)
 * Function Definitions
@@ -30,7 +30,8 @@
 * const support
 
 ## Far-Future
-* Customizable compilation pipeline, this would allow for custom operators and types **(Done)**
+* Customizable compilation pipeline, this would allow for custom operators and types **(Done 10/18)**
+* Support for overloaded functions
 
 ## Possible
 * Support for long datatypes
