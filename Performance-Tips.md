@@ -91,3 +91,8 @@ So how is it possible to take advantage of this performance increase at all?
 The CCL Engine provides a way to insert new function types into the lookup table before compilation. This technique can increase your performance dramatically, but it does mean that you have to do more setup. 
 
 Add the required method signatures before compilation time by loading a library that has custom delegate signatures. I will elaborate on this in a coming module...
+
+### Fields, Methods and Properties
+
+This is a little counter-intuitive, but it is faster to access a property on an object than it is to access a field...
+
