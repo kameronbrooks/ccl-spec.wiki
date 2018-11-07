@@ -1,4 +1,4 @@
-# Working with a Context(0.5.1)
+# Working with a Context(1.0.0)
 
 ## What is a context?
 
