@@ -1,4 +1,4 @@
-# Features & Syntax (0.8.2)
+# Features & Syntax (1.0.0)
 
 CCL is based on the C family of languages. As it is not intended to be a complete standalone language, it is lacking a few features that come built in to most modern programming languages. 
 
@@ -16,12 +16,14 @@ Most of the supported operators should be familiar, as they are the same as most
 
 `!x` Boolean Negate (Not)
 
-_(implicit increment and decrement by 1, not supported)_
+`x++` Post Increment
+
+`x--` Post Decrement
+
+_(pre increment operators not supported)_
 ```c
 ++x // Not supported
-x++ // Not supported
 --x // Not supported
-x-- // Not supported
 ```
 
 ### Arithmetic 
@@ -91,6 +93,8 @@ _(x = x / y)_
 
 ```x !:: arr``` Not-In-Set (return false if array contains element) _New*_
 
+```arr2 => arr1``` Array Copy (copies the contents of arr2 into arr1) _New*_ _Coming Soon_
+
 ### Member Access
 
 ```y.x``` Member Access  
@@ -107,7 +111,7 @@ _access the property or method 'x' on object 'y' if x exists and is not null. If
 
 CCL mostly behaves like a strongly typed language, there are a few cases that it does not. Variables that are primitive types are declared at "compile" time and cannot be dynamically created on the heap. Primitive types are strongly typed  _(technically, they are on the heap but not from the point-of-view of the interpreted CCL script)_
 
-The supported primitive types are:
+The default supported primitive types are:
 * bool
 * int
 * float
@@ -186,6 +190,15 @@ int[] arr = new int[10];
 [0, 1, 2, 3] // int array
 [0.0, 1.1, 2.2, 3.3] // float array
 ["hello", "world"] // string array
+```
+
+Arrays are reference types, so while it is true that you cannot change the size of an array at run-time, you can still assign an array variable to another array of a different size.
+
+```javascript
+int[10] arr;      // arr points to an array of int[10]
+
+arr = [0,1,2,3];  // arr now points to a new array of int[4];
+                  // The old array of int[10] is forgotten and will be cleaned up by the garbage collector
 ```
 
 _Side Note: Why did I choose to use `[]` instead of `{}` for array literals?_
