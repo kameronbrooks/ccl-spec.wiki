@@ -1,4 +1,4 @@
-## Speed
+# Speed
 The speed of your CCL script depends on a few factors. There are may performance tricks and optimizations in the compiler that make the scripts run as fast as possible. The performance of compiled ccl code is 20x to 150x slower than that of straight c# code. That sounds bad, but it is actually pretty fast compared to straight vanilla c# reflection which can be 500x to 1000x slower than straight C#.
 
 With that being said, the CCL engine still runs on Reflection, and even with all the optimizations, reflection will still be the slowest part of your program. 
@@ -90,27 +90,4 @@ So how is it possible to take advantage of this performance increase at all?
 
 The CCL Engine provides a way to insert new function types into the lookup table before compilation. This technique can increase your performance dramatically, but it does mean that you have to do more setup. 
 
-Add the required method signatures before compilation time by calling:
-```c
-// This will register the signature type
-FunctionTypeLibrary.Add(Type t, Func<object, object[], object> handler);
-```
-
-Example, 
-
-```c
-// This will register the signature type
-FunctionTypeLibrary.Add(
-   typeof(Func<MyContext,int,MyMemberClass>),
-   (object func, object[] args) => { 
-      return ((Func<MyContext,int,MyMemberClass>)func)((MyContext)args[0], (int)args[1]);
-   }
-
-);
-```
-
-**This just took a dark and scary turn, what just happened?**
-
-I didn't say that it was pretty, but it is fast. 
-
-So what did I just do? I added a lambda function to the library that casts the supplied function `func` and calls it using the specified signature and passes in the arguments `args` to the recast function called inside the lambda.
+Add the required method signatures before compilation time by loading a library that has custom delegate signatures. I will elaborate on this in a coming module...
