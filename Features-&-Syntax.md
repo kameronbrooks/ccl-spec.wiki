@@ -93,7 +93,7 @@ _(x = x / y)_
 
 ```x !:: arr``` Not-In-Set (return false if array contains element) _New*_
 
-```arr2 => arr1``` Array Copy (copies the contents of arr2 into arr1) _New*_ _Coming Soon_
+```arr1 := arr2``` Array Copy (copies the contents of arr2 into arr1) _New*_ _Coming Soon_
 
 ### Member Access
 
