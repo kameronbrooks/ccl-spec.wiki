@@ -2,9 +2,7 @@
 * [Features & Syntax](https://github.com/kameronbrooks/ccl-spec/wiki/Features-&-Syntax)
    * [Types](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Variables-&-Types)
    * [Operators](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Operators)
-   * [If](#)
-   * [For](#)
-   * [While](#)
+   * [Control Statments](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Control-Statements)
 * How-To
    * [Working With a Context](#)
 * [Roadmap](https://github.com/kameronbrooks/ccl-spec/wiki/Roadmap)
