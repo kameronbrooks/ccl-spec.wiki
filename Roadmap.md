@@ -2,7 +2,7 @@
 
 ## Near-Future
 
-* Context compatibility headers
+* Context compatibility headers **(Done 11/18)**
    * Specify the name of the context data type at at the head of the CCL file 
 * Support for sbyte datatypes 
 * Bitwise operators **(Done 10/18)**
