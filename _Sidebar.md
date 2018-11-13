@@ -1,6 +1,6 @@
 * [Home](https://github.com/kameronbrooks/ccl-spec/wiki)
 * [Features & Syntax](https://github.com/kameronbrooks/ccl-spec/wiki/Features-&-Syntax)
-   * [Types](#)
+   * [Types](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Variables-&-Types)
    * [Operators](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Operators)
    * [If](#)
    * [For](#)
