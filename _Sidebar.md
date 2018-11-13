@@ -1,7 +1,7 @@
 * [Home](https://github.com/kameronbrooks/ccl-spec/wiki)
 * [Features & Syntax](https://github.com/kameronbrooks/ccl-spec/wiki/Features-&-Syntax)
    * [Types](#)
-   * [Operators](#)
+   * [Operators](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Operators)
    * [If](#)
    * [For](#)
    * [While](#)
