@@ -28,3 +28,13 @@ if(x==5) {return x
 + 5
 ;}
 ```
+I really don't recommend that last style though...
+
+## Comments
+
+Comments begin with `//`and are all line comments
+```c#
+// This is a comment
+bool notComment = true;
+```
+Comments are the only place where a newline matters, a newline character ends a comment
