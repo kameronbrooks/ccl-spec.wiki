@@ -1,5 +1,6 @@
 * [Home](https://github.com/kameronbrooks/ccl-spec/wiki)
 * [Features & Syntax](https://github.com/kameronbrooks/ccl-spec/wiki/Features-&-Syntax)
+   * [Syntax](https://github.com/kameronbrooks/ccl-spec/wiki/General-Syntax)
    * [Types](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Variables-&-Types)
    * [Operators](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Operators)
    * [Control Statments](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Control-Statements)
