@@ -1,4 +1,3 @@
-### General Syntax
 
 ## Semi-Colons!
 A CCL script is a collection of statements. In general, each statement ends with a semi-colon `;`. The semi-colon is mandatory.
