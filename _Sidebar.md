@@ -5,7 +5,7 @@
    * [Operators](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Operators)
    * [Control Statments](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Control-Statements)
 * How-To
-   * [Working With a Context](#)
+   * [Working With a Context](https://github.com/kameronbrooks/ccl-spec/wiki/Working-with-a-Context)
 * [Roadmap](https://github.com/kameronbrooks/ccl-spec/wiki/Roadmap)
 * Advanced
    * [Creating Libraries](https://github.com/kameronbrooks/ccl-spec/wiki/Advanced:-Creating-Libraries)
