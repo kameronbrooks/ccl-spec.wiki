@@ -8,4 +8,4 @@
    * [Working With a Context](#)
 * [Roadmap](https://github.com/kameronbrooks/ccl-spec/wiki/Roadmap)
 * Advanced
-   * [Creating Libraries](#)
+   * [Creating Libraries](https://github.com/kameronbrooks/ccl-spec/wiki/Advanced:-Creating-Libraries)
