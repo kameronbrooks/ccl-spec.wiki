@@ -1,4 +1,5 @@
 * [Home](https://github.com/kameronbrooks/ccl-spec/wiki)
+* [Objective](https://github.com/kameronbrooks/ccl-spec/wiki/Purpose-&-Objective)
 * [Features & Syntax](https://github.com/kameronbrooks/ccl-spec/wiki/Features-&-Syntax)
    * [Syntax](https://github.com/kameronbrooks/ccl-spec/wiki/General-Syntax)
    * [Variable Scope](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Variable-Scope)
