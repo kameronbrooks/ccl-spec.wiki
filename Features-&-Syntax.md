@@ -13,23 +13,6 @@ You can pass methods in from the context, but you cannot create new functions wi
 
 [Control Statements](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Control-Statements)
 
+[Return Statement](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Return)
 
-### Return 
-
-return stops the execution of the script, and can be used to return a value to the calling application
-```c#
-return; // exits the script 
-```
-
-```c#
-return 1; // exits the script and returns 1 to the calling application
-```
-
-### Require
-
-```c#
-require "MyContext";
-```
-
-Specifies the accepted type of context class. If there is a `require` statement in your script, you will only be able to pass in contexts that match the specified type. Otherwise you will get a run-time exception. If no require statement is specified, you can try to pass in any context object.
-
+[Require Statement](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Statements---Require)
