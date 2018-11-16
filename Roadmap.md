@@ -2,7 +2,7 @@
 
 ## Near-Future
 
-* Context compatibility headers **(Done 11/18)**
+* Context compatibility headers **(Done 11/08)**
    * Specify the name of the context data type at at the head of the CCL file 
 * Support for sbyte datatypes 
 * Bitwise operators **(Done 10/18)**
@@ -18,6 +18,8 @@
 * Function Definitions
    * Define new functions in CCL scripts 
 * Null-Conditional member access operator
+* Subroutine exports
+   * export a function from ccl and call it from outside the ccl engine
 * Advanced array operations
    * is subset `::`
    * union `+`
@@ -27,7 +29,8 @@
 * Dictionary Support
 * Enum support
 * Struct support
-* const support
+* Const support
+* Multi-dimensional arrays
 
 ## Far-Future
 * Customizable compilation pipeline, this would allow for custom operators and types **(Done 10/18)**
