@@ -7,6 +7,7 @@
    * [Control Statments](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Control-Statements)
    * Statements
       * [Return](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Return)
+      * [Require](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Statements---Require)
 * How-To
    * [Working With a Context](https://github.com/kameronbrooks/ccl-spec/wiki/Working-with-a-Context)
 * [Roadmap](https://github.com/kameronbrooks/ccl-spec/wiki/Roadmap)
