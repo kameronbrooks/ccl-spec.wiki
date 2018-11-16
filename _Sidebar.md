@@ -11,6 +11,7 @@
       * [Require](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Statements---Require)
 * How-To
    * [Working With a Context](https://github.com/kameronbrooks/ccl-spec/wiki/Working-with-a-Context)
+   * [Demo](https://github.com/kameronbrooks/ccl-spec/wiki/Demo)
 * [Roadmap](https://github.com/kameronbrooks/ccl-spec/wiki/Roadmap)
 * Advanced
    * [Creating Libraries](https://github.com/kameronbrooks/ccl-spec/wiki/Advanced:-Creating-Libraries)
