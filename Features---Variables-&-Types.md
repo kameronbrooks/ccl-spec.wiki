@@ -101,11 +101,11 @@ If you run the script again, it will return `2`. The reason for that is that `ar
 
 If you want manually initialize the array at the start of each script, you have to assign a new array literal
 ```c#
-int[1] arr = [0]; // new array litteral
+int[1] arr = [0]; // new array literal
 
 arr[0] += 1;
 
-return arr[0]; // what does this return ? always 1
+return arr[0]; // what does this return? always 1
 ```
 
 **Array Literals**
