@@ -78,6 +78,9 @@ int[4] arr3 = [0, 1, 2, 3];
 int arr[10];
 int[] arr = new int[10];
 ```
+
+When declaring an array, the size must be a numeric literal. expressions and identifiers are not allowed for array size declaration.
+
 **Array Literals**
 ```javascript
 [0, 1, 2, 3] // int array
