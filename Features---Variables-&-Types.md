@@ -79,7 +79,34 @@ int arr[10];
 int[] arr = new int[10];
 ```
 
+**Things to Keep in Mind**
+
 When declaring an array, the size must be a numeric literal. expressions and identifiers are not allowed for array size declaration.
+
+Keep in mind! Arrays are reference types, not value types. What that means is that it is not created when it is declared at run-time.
+
+The array that the identifier points to is actually created at compile time. If your script modifies the value of one of the elements in the array, that change is persistent throughout multiple executions of the script. 
+For example:
+```c#
+int[1] arr;
+
+arr[0] += 1;
+
+return arr[0]; // what does this return ?
+```
+
+If you run that script once, it will return `1`. That seems reasonable, because the default value for an int is 0, so you would expect int[1] to be initialized to an array that contains one 0. `[0]`. so `0 + 1 = 1` right?
+
+If you run the script again, it will return `2`. The reason for that is that `arr[0]` was modified the first time the script ran and now `arr[0]` equals `1`. It is not re-initialized when the script is run again, it points to the same object and is not recreated each time the script is run. 
+
+If you want manually initialize the array at the start of each script, you have to assign a new array literal
+```c#
+int[1] arr = [0]; // new array litteral
+
+arr[0] += 1;
+
+return arr[0]; // what does this return ? always 1
+```
 
 **Array Literals**
 ```javascript
