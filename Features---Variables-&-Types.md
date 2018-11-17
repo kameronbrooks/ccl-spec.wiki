@@ -16,6 +16,42 @@ Var types are weakly typed and can reference primitive, object, and array types.
 
 `var x = 1`
 
+### Variable Declarations
+
+Variables are defined by specifying the datatype name and then an identifier. 
+```c#
+int x;
+```
+
+Variables can also be assigned to when declared to give them an initial value
+```c#
+int x = 1;
+```
+
+Variables that are not immediately assigned to when declared can have interesting behavior. They are actually set to a default value at **compile** time. Which means that a variable will be set to it's default type before the script runs the first time. If the variable is modified by the script, its new value will persist the next time it is run
+
+For example,
+```c#
+int i;    // should default to 0 for first execution
+
+i += 1;   // i = 1 + 0;
+return i; // what will this return? 
+```
+
+If you run it the first time, you will get a result of `1`
+
+If you run it a second time, the script will return `2`
+
+Every time this script is executed, the variable `i` is incremented, and the value is not reset before the script runs again. If you want the variable `i` to start at 0 each time the script is run, you will have to assign a 0 to the variable when it is declared.
+
+```c#
+int i = 0;    // make sure that i is 0
+
+i += 1;   // i = 1 + 0;
+return i; // will always return 1
+```
+
+
 ### Casting
 You can cast objects and primitives to other primitive types
 
@@ -83,7 +119,7 @@ int[] arr = new int[10];
 
 When declaring an array, the size must be a numeric literal. expressions and identifiers are not allowed for array size declaration.
 
-Keep in mind! Arrays are reference types, not value types. What that means is that it is not created when it is declared at run-time.
+Keep in mind! Just like the other variable types, arrays are not created when it is declared at run-time.
 
 The array that the identifier points to is actually created at compile time. If your script modifies the value of one of the elements in the array, that change is persistent throughout multiple executions of the script. 
 For example:
