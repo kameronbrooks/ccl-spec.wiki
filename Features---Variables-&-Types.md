@@ -10,11 +10,6 @@ The default supported primitive types are:
 * float
 * string
 
-You can also declare a variable without a predefined type as `var`
-
-Var types are weakly typed and can reference primitive, object, and array types. Under the hood, they are objects, and can point to any object type.
-
-`var x = 1`
 
 ### Variable Declarations
 
@@ -51,6 +46,38 @@ i += 1;   // i = 1 + 0;
 return i; // will always return 1
 ```
 
+### Object
+
+You can also declare a variable without a predefined type as `object`
+
+Object variables can reference primitive, reference, and array types. Under the hood, they are C# objects, and can point to any C# object type.
+
+`object x = 1`
+
+Any object that does not have a typedef defined in the assembly can only be an object type, so if your context returns a custom class, the only type of variable that can reference it is an `object`.
+
+For example, if a function in my context returns a `MyClass` type, the only variable that can reference it is an `object`
+
+```c#
+object ob = GetMyClass(); // assign a type MyClass to the variable ob
+
+ob.myclassMember = 10;    // use the variable like a MyClass type
+```
+
+One caveat with using object variables is that the compiler does not know the type at compile time. Since the type is not known at compile time, the compiler does not know which operators operate on the specified variable.
+
+```c#
+int i = 1;
+
+int j = i + i; // this is ok, the compiler knows that i is an integer
+
+object ob = i; // set ob to int i
+
+j = ob + ob;   // this is not ok, the compiler does not know the type at compile time. object + object doesn't work
+```
+
+This issue is partially rectified by type inference, which is covered in another section
+
 
 ### Casting
 You can cast objects and primitives to other primitive types
@@ -61,6 +88,14 @@ float y = (float)x;   //float
 int w = (int)"123";   //int
 bool z = (bool)1.1;   //bool
 ```
+
+When casting array literals, they must be surrounded in parenthesis
+
+```javascript
+Vector3 x = (Vector3)([0,0,0]); // ok
+Vector3 y = (Vector3)[0,0,0];   // fails miserably 
+```
+
 
 ### Literals
 
