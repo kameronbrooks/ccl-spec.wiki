@@ -195,6 +195,9 @@ arr = [0,1,2,3];  // arr now points to a new array of int[4];
                   // The old array of int[10] is forgotten and will be cleaned up by the garbage collector
 ```
 
+**Numeric Arrays**
+Mixed arrays of ints and floats are not allowed, but if any elements in an array literal are float types, the entire array will be an int array
+
 _Side Note: Why did I choose to use `[]` instead of `{}` for array literals?_
 
 _This is one thing that I like about javascript syntax, so I decided to incorporate that syntax into this language. And it is also easier, as curly braces have several uses already. I did not want to have the compiler have to figure out if it was supposed to be a new block scope or the beginning of an array literal..._
