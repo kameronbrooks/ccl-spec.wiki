@@ -2,7 +2,9 @@
 
 ### Types
 
-CCL mostly behaves like a strongly typed language, there are a few cases that it does not. Variables that are primitive types are declared at "compile" time and cannot be dynamically created on the heap. Primitive types are strongly typed  _(technically, they are on the heap but not from the point-of-view of the interpreted CCL script)_
+CCL is strongly typed and supports value and reference types. Most variables are allocated at compile time and by default, value types cannot be created during script execution. _(There are exceptions to this)_ 
+
+There is no `new` keyword to allocate new reference variables at execution time, so you cannot create new objects in the usual c# way.
 
 The default supported primitive types are:
 * bool
