@@ -18,7 +18,7 @@ CCL was designed to be used with Unity games and applications. CCL provides a wa
 The basic idea behind CCL is that it is driven by a predefined [**"Context"**](https://github.com/kameronbrooks/ccl-spec/wiki/Working-with-a-Context). 
 Before a CCL script is run, a Context object is passed to the CCL script. The context defines the interface that is required for the script to interact with your application. CCL can act on the provided object to get data in and out of the application. 
 
-A CCL file or CCL script can be loaded while the game/application is running. The application can then compile the code into a delegate or it can interpret and execute the code at execution time.
+A CCL file or CCL script can be loaded while the game/application is running. The application can then compile the code into a new function and invoke that function.
 
 ## The Future of CCL
 
