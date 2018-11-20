@@ -4,6 +4,7 @@
    * [Syntax](https://github.com/kameronbrooks/ccl-spec/wiki/General-Syntax)
    * [Variable Scope](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Variable-Scope)
    * [Types](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Variables-&-Types)
+   * [Type Inference] (https://github.com/kameronbrooks/ccl-spec/wiki/Type-Inference)
    * [Operators](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Operators)
    * [Control Statments](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Control-Statements)
    * Statements
