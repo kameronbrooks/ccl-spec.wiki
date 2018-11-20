@@ -196,7 +196,13 @@ arr = [0,1,2,3];  // arr now points to a new array of int[4];
 ```
 
 **Numeric Arrays**
-Mixed arrays of ints and floats are not allowed, but if any elements in an array literal are float types, the entire array will be an int array
+Mixed arrays of ints and floats are not allowed, but if any elements in an array literal are float types, the entire array will be an float array.
+
+```c#
+[0, 0, 0, 1]   // int array, no floats 
+[0.0, 1, 1, 1] // float array, at least one float
+[0, 0, 0, 1.0] // float array, at least one float
+```
 
 _Side Note: Why did I choose to use `[]` instead of `{}` for array literals?_
 
