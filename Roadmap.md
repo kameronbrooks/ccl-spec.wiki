@@ -15,7 +15,7 @@
 * Hex literals for sbyte, int **(Done 10/18)**
    * 0xFF = (sbyte)
    * 0xFFFF = (int)
-* Function Definitions
+* Function Definitions  **(Done 11/26)**
    * Define new functions in CCL scripts 
 * Null-Conditional member access operator
 * Subroutine exports
