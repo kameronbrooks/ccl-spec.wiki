@@ -10,6 +10,7 @@
    * Statements
       * [Return](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Return)
       * [Require](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Statements---Require)
+   * [Functions](https://github.com/kameronbrooks/ccl-spec/wiki/Functions)
 * How-To
    * [Working With a Context](https://github.com/kameronbrooks/ccl-spec/wiki/Working-with-a-Context)
    * [Demo](https://github.com/kameronbrooks/ccl-spec/wiki/Demo)
