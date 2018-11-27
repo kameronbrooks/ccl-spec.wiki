@@ -11,7 +11,7 @@ You can access static methods of any type that is defined in the assembly. _(Any
 
 Do not expose custom types that have static methods with unexpected security implications. Some classes have static members/methods that can have disastrous security consequences. For example, when creating the built-in libraries for the engine, I included a TypeDef for the UnityEngine.GameObject class. I quickly realized this was a bad idea because I could use the static methods in the `GameObject` class to "hack" the application in interesting ways! I used `GameObject.Find()` to find the UI elements in the application and move them around or even use `GameObject.Destroy(gameobject)` to destroy them.
 
-It would not be good if you expose the ability to destroy any find and modify or destroy any gameobject in the app at run-time from code written at run-time!
+It would not be good if you expose the ability to find, modify or destroy any GameObject in the app at run-time from code written at run-time!
 
 The GameObject class is a particularly heinous example of insecure classes to expose, but there are countless others. Other examples would be:
 * IO.File
