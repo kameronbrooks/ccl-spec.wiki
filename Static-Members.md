@@ -19,4 +19,4 @@ The GameObject class is a particularly heinous example of insecure classes to ex
 * UnityEngine.Application
 the list goes on... there are countless horrible ways to compromise the security of your application. 
 
-Before exposing a type to the assembly, make sure to take into account the static members that will be accessible to the ccl when you do. **You should treat ccl code as unsafe code, you have no guarantees that what is passed in is not malicious**
+Before exposing a type to the assembly, make sure to take into account the static members that will be accessible to the ccl when you do. **You should treat ccl scripts as unsafe code, you have no guarantees that what is passed in to the engine is not malicious**
