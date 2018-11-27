@@ -16,4 +16,4 @@
    * [Demo](Demo)
 * [Roadmap](Roadmap)
 * Advanced
-   * [Creating Libraries](Advanced:-Creating-Libraries)
+   * [Creating Libraries](Creating-Libraries)
