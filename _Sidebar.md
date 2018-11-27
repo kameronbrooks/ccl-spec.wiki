@@ -7,6 +7,7 @@
    * [Type Inference](Type-Inference)
    * [Operators](Features---Operators)
    * [Control Statments](Features---Control-Statements)
+   * [Static Members](Static-Members)
    * Statements
       * [Return](Features---Return)
       * [Require](Features---Statements---Require)
