@@ -12,6 +12,7 @@
       * [Return](Features---Return)
       * [Require](Features---Statements---Require)
    * [Functions](Functions)
+* [Known Issues](Known-Issues)
 * How-To
    * [Working With a Context](Working-with-a-Context)
    * [Demo](Demo)
