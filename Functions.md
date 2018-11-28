@@ -50,17 +50,6 @@ _void functions actually still do return an object, but that object is null_
 
 ## Recursion
 
-Functions do support recursion, which means that a function can call itself. For example:
+Functions do not support recursion, which means that a function cannot call itself. This feature will be added later, currently as of 1.2.1 variables are statically allocated.
 
-```c#
-// Fibonacci 
-
-int fib(int n) {
-   if(n == 0) return 0;
-   if(n == 1) return 1;
-   return fib(n-1) + fib(n-2);  // function calls itself
-}
-```
-
-Be very careful with recursion, it is a good way to end with an infinite loop if you do it incorrectly.
  
