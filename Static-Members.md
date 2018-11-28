@@ -20,3 +20,10 @@ The GameObject class is a particularly heinous example of insecure classes to ex
 the list goes on... there are countless horrible ways to compromise the security of your application. 
 
 Before exposing a type to the assembly, make sure to take into account the static members that will be accessible to the ccl when you do. **You should treat ccl scripts as unsafe code, you have no guarantees that what is passed in to the engine is not malicious**
+
+## AllowStaticMembers
+_Feature added: 1.2.2_
+
+If you want to expose a variable type that has static members that may compromise your application, you can override the `allowStaticMembers` property in the custom TypeDef. if `MyTypeDef.allowStaticMembers` returns false, the ccl script cannot access the static members on the type.
+
+**So exposing the UnityEngine.GameObject type to the ccl assembly would be safe, as long as I make sure that it's corresponding TypeDef.allowStaticMembers returns false.**
