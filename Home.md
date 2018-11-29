@@ -38,6 +38,5 @@ Eventually, the goal would be to push the limits of execution speed of dynamical
 
 ### Cons
 
-* Compiled CCL is about 35-150 times slower than executing C# code
-* Interpreted CCL is about 500-1000 times slower than executing C# code _(no longer supported)_
-* Heavy reliance on reflection _(causes slowness)_
+* Compiled CCL is about 10-100 times slower than executing C# code
+* Reliance on reflection _(causes slowness)_
