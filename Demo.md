@@ -1,6 +1,6 @@
 ## A Simple CCL Engine Demo
 
-This is a simple Unity UI example that changes the color of the screen based on a CCL script. This demo is not very exciting, but it shows what kind of things are possible with runtime scripting.
+This is a simple Unity UI example that changes the color of the screen based on a CCL script. This demo is super basic, but it shows you how to use the engine in your application.
 
 ### First, Create The Context Class
 
@@ -34,21 +34,18 @@ class MyApplication : MonoBehaviour {
       //...
    }
    public void Start() {
+      // Get the script from somewhere...
       string script = LoadScript("demo_file.ccl");
 
-      // Initialize the library to take advantage of delegate caching
-      RuntimeFunctionLibrary.Initialize();
-
-      // Create Lexer to tokenize script
-      Lexer lexer = new Lexer();
-      Token[] tokens = lexer.Tokenize(script);
-
-      // Create compiler to compile script
-      Compiler compiler = new Compiler(tokens);
+      // Load the standard libraries into the CCL Assembly
+      // The libraries need to be loaded before compiling the scripts that need them
+      CCL.ScriptUtility.LoadStandardLibraries();
 
       // Compile script, it is best to call this in a try catch, in case the script has an error
       try {
-         _compiledScript = compiler.Compile();
+         // Compile script
+         // Pass in the context class type at compile time
+         _compiledScript = CCL.ScriptUtility.CompileScript(script, typeof(ApplicationContext));
          
          // Pass in context
          _compiledScript.SetContext(_context);
@@ -59,7 +56,7 @@ class MyApplication : MonoBehaviour {
 
    public RunScript() {
       try {
-         _compiledScript.function();
+         _compiledScript.Invoke();
       } catch (Exception e) {
          // Run Time Error Handling code...
       }
@@ -70,7 +67,7 @@ class MyApplication : MonoBehaviour {
 
 ### The CCL File
 
-This script can come from anywhere, it can be in the Resources folder, or saved in the persistent data folder on the end users device, it can even be fetched from a server when the application starts. The point is, it does not have to exist when you build the game/app. It will be fetched dynamically when the user starts the game/app.
+This script can come from anywhere, it can be in the Resources folder, or saved in the persistent data folder on the end users device, it can even be fetched from a server when the application starts. The point is, it does not have to exist when you build the game/app. It can be fetched dynamically when the user starts the game/app or written on the fly by the user is you like.
 
 **Example 1**
 
