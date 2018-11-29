@@ -1,5 +1,5 @@
 # Speed
-The speed of your CCL script depends on a few factors. There are may performance tricks and optimizations in the compiler that make the scripts run as fast as possible. The performance of compiled ccl code is 20x to 150x slower than that of straight c# code. That sounds bad, but it is actually pretty fast compared to straight vanilla c# reflection which can be 500x to 1000x slower than straight C#.
+The speed of your CCL script depends on a few factors. There are may performance tricks and optimizations in the compiler that make the scripts run as fast as possible. The performance of compiled ccl code is 10x to 100x slower than that of straight c# code. That sounds bad, but it is actually pretty fast compared to straight vanilla c# reflection which can be 100x to 500x slower than straight C#.
 
 With that being said, the CCL engine still runs on Reflection, and even with all the optimizations, reflection will still be the slowest part of your program. 
 
@@ -38,13 +38,13 @@ When using Reflection, the most time consuming part seems to be calling function
 
 1. You can create an closed instance delegate, cast it to the correct type, and then call it like a regular function. _This yields a pretty amazing performance increase. For example, 50ms instead of 500ms_
 
-2. You can create an open delegate, cast it to the the correct type, and pass in the calling object as the first argument and then the normal arguments _This yields an incredible performance increase. For example, 3ms instead of 500ms_
-
+2. You can create an open delegate, cast it to the the correct type, and pass in the calling object as the first argument and then the normal arguments _This yields an incredible performance increase. For example, 10ms instead of 500ms_
+unfortunately open delegates are out of the picture as 
 There are a few major drawbacks to these approaches:
 
 First issue, the process of creating an instance delegate and caching it takes more time than just invoking the method... so if you are only going to call the method less than thrice, it is not worth caching it.
 
-Second, for both approaches, you must know the delegate type ahead of time. The only way you can get away without using invoke is if you can cast the function to the correct type. So the type must be known before hand. This can be achieved by looking up a function type in a dictionary of predefined function types that are likely to be used and calling its respective cast. All the normal primitive types are stored in the look up table, like:
+Second, for both approaches, you must know the delegate type ahead of time. The only way you can get away without using invoke is if you can cast the function to the correct type. So the type must be known before hand. This can be achieved by looking up a function type in a dictionary of predefined function types that are likely to be used and calling its respective cast. Signatures for all the normal primitive types are stored in the assembly, like:
 ```c#
 Action<>
 Action<bool>
@@ -57,40 +57,30 @@ Func<int,int>
 etc...
 ```
 
-If a function type is not in the table, then it cannot be called using this trick and must be called with `Invoke` _(which is slow)_
+If a function signature is not in the assembly, then it cannot be called using this trick and must be called with `Invoke` _(which is slow)_
 
-What that means is that functions that are not primitive types or generic object class, cannot be known ahead of time and thus cannot take advantage of this performance increase. A method of type `Func<int,MyClass1>` will not be found in the lookup table, and must be called with `Invoke`. The CCL engine does support methods of type `Func<object,object>`, so if you make the method signature match that and then cast the objects to the appropriate type from within the function, you can take advantage of this performance increase.
+What that means is that functions that are not primitive types or generic object class, cannot be known ahead of time and thus cannot take advantage of this performance increase. A method of type `Func<int,MyClass1>` will not be found in the assembly, and must be called with `Invoke`. The CCL engine does support methods of type `Func<object,object>`, so if you make the method signature match that and then cast the objects to the appropriate type from within the function, you can take advantage of this performance increase.
 
 For example,
 ```c
 class DemoContext {
-   // This will be optimized because the signature is in the lookup table
+   // This will be optimized because the signature is in the assembly 
    int Add(int x, int y) {
       return x + y;
    }
-   // This will not be optimized because the signature is not in the lookup table
+   // This will not be optimized because the signature is not in the assembly 
    // This will be slower because it will have to be called with Invoke()
    int Add(int x, MyClass1 y) {
       return x + y.member1;
    }
 
-   // This will be optimized because the signature is in the lookup table   
+   // This will be optimized because the signature is in the assembly 
    // Though there are certain costs to casting and boxing/unboxing
    int Add(object x, object y) {
       return (int)x + ((MyClass1)y).member1;
    }
 }
 ```
-
-This can be a workaround for the closed delegate method(#1), but what about the open delegate technique?
-
-Open delegates are even trickier because to create the open delegate you have to know the method signature and calling type from the start. That is a real problem when dealing with methods of context objects because your context is defined by you. Since the type is created by you, I cannot bake it into the lookup table that ships with the engine. 
-
-So how is it possible to take advantage of this performance increase at all?
-
-The CCL Engine provides a way to insert new function types into the lookup table before compilation. This technique can increase your performance dramatically, but it does mean that you have to do more setup. 
-
-Add the required method signatures before compilation time by loading a library that has custom delegate signatures. I will elaborate on this in a coming module...
 
 ### Fields, Methods and Properties
 
