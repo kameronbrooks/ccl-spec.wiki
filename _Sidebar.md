@@ -2,7 +2,7 @@
 * [Objective](Purpose-&-Objective)
 * [Features & Syntax](Features-&-Syntax)
    * [Syntax](General-Syntax)
-   * [Variable Scope](eatures---Variable-Scope)
+   * [Variable Scope](Features---Variable-Scope)
    * [Types](Features---Variables-&-Types)
    * [Type Inference](Type-Inference)
    * [Operators](Features---Operators)
