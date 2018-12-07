@@ -17,4 +17,4 @@ You can pass methods in from the context, but you cannot create new functions wi
 
 [Require Statement](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Statements---Require)
 
-[Require Statement](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Functions)
+[Functions](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Functions)
