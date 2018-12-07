@@ -2,10 +2,7 @@
 
 CCL is based on the C family of languages. As it is not intended to be a complete standalone language, it is lacking a few features that come built in to most modern programming languages. 
 
-It is object-oriented, but you cannot define or create new objects with CCL alone. 
-
-You can pass methods in from the context, but you cannot create new functions with CCL. 
-
+You can use objects passed in from the context, but you cannot define new object/class types in a ccl script. In earlier versions, you could not create functions either. As of 1.2.2 you can define functions in a ccl script.
 
 [Operators](https://github.com/kameronbrooks/ccl-spec/wiki/Features---Operators)
 
