@@ -1,4 +1,4 @@
-* [Home]()
+* [Home](https://github.com/kameronbrooks/ccl-spec/wiki)
 * [Objective](Purpose-&-Objective)
 * [Features & Syntax](Features-&-Syntax)
    * [Syntax](General-Syntax)
