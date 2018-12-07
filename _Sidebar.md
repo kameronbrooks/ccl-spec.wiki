@@ -6,6 +6,7 @@
    * [Types](Features---Variables-&-Types)
    * [Type Inference](Type-Inference)
    * [Operators](Features---Operators)
+      * [Array](Special-Array-Operations)
    * [Control Statments](Features---Control-Statements)
    * [Static Members](Static-Members)
    * Statements
