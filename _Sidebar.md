@@ -12,6 +12,7 @@
    * Statements
       * [Return](Features---Return)
       * [Require](Features---Statements---Require)
+      * [Helpme](https://github.com/kameronbrooks/ccl-spec/wiki/Help-Statement)
    * [Functions](Functions)
 * [Known Issues](Known-Issues)
 * How-To
