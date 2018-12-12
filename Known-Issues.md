@@ -14,6 +14,6 @@
    Functions cannot call themselves at this current time, and that bothers me deeply. I will be working toward a solution 
    in the near future.
 
-* **Overloaded Functions**
+* **Overloaded Functions** (This is actually in testing, should be resolved soon)
 
    This is also a fact that disturbs me to my core, at this moment, the engine cannot handle an overloaded function. I know.. trust me, it kills me inside. If a method has multiple signatures, and you try to use it in a ccl script, you will most-likely get an ambiguous argument error. This is a top priority issue at the moment
