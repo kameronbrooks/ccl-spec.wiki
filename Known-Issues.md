@@ -11,7 +11,7 @@
    part of this engine as fast as possible without having to sacrifice flexibility.
 * **No recursion support**
 
-   Functions cannot call themselves at this current time, and that bothers me deeply. I will be working toward a solution 
+   CCL Functions cannot call themselves at this current time, and that bothers me deeply. I will be working toward a solution 
    in the near future.
 
 * **Overloaded Functions** (This is actually in testing, should be resolved soon)
