@@ -4,7 +4,11 @@ This is a simple Unity UI example that changes the color of the screen based on 
 
 ### First, Create The Context Class
 
+In unity, create a new c# file
 ```c#
+// C#
+// Context Class
+
 class ApplicationContext: MonoBehaviour {
    [SerializeField]
    private Image _bgImage;
@@ -22,7 +26,12 @@ class ApplicationContext: MonoBehaviour {
 
 ### The Application Class
 
+In unity, create another new c# file
+
 ```c#
+// C#
+// Application Class
+
 class MyApplication : MonoBehaviour {
    CompiledScript _compiledScript;
 
@@ -72,6 +81,8 @@ This script can come from anywhere, it can be in the Resources folder, or saved 
 **Example 1**
 
 ```c#
+// CCL
+
 SetBackgroundColor(0.0, 1.0, 0.0);   // Set background color to a green
 ```
 The script set the background color of the app to green, based on a CCL script that was loaded at run time. The CCL script sets the background color of the app using a method on the context object named `SetBackgroundColor`.
@@ -79,6 +90,8 @@ The script set the background color of the app to green, based on a CCL script t
 **Example 2**
 
 ```c# 
+// CCL
+
 int dayOfWeek = (int)GetDateTime().DayOfWeek;
 if(dayOfWeek == 0) { // If today is Sunday
    SetBackgroundColor(0.0, 1.0, 0.0);   // Set background color to a green
