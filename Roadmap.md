@@ -26,6 +26,8 @@
    * intersection `<>`
 
 ## Future
+- [ ] Support for recursive ccl functions
+- [ ] Functions as first class objects
 - [ ] Dictionary Support
 - [ ] Enum support
 - [ ] Struct support
@@ -38,5 +40,5 @@
 - [ ] Dynamic Types, similar to objects in javascript. Kindof like a collection of key value pairs
 
 ## Possible
-- [ ] Support for long datatypes
-- [ ] Support for char datatypes
+- [ ] Builtin Libraries for long datatypes
+- [ ] Builtin Libraries for char datatypes
