@@ -12,9 +12,10 @@
    * Statements
       * [Return](Features---Return)
       * [Require](Features---Statements---Require)
-      * [Helpme](https://github.com/kameronbrooks/ccl-spec/wiki/Help-Statement)
+      * [Helpme](Help-Statement)
    * [Functions](Functions)
 * [Known Issues](Known-Issues)
+* [Built-in Libraries](Built-in-Libraries)
 * How-To
    * [Working With a Context](Working-with-a-Context)
    * [Demo](Demo)
