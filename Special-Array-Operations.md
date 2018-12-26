@@ -25,6 +25,8 @@ Here are some examples:
 [0,3] :: [0,1];   // false
 ```
 
+- - -
+
 ### !:: Operator
 
 The expression `x :: y` returns true if the set `x` is not a subset of `y`
