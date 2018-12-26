@@ -19,6 +19,8 @@ helpme Vector3;
 // ...
 ```
 
+- - -
+
 ### Helpme Object
 
 When used with an instance of an object, it returns a list of all of the instance methods, fields and properties of that class. 
@@ -37,6 +39,8 @@ helpme vec;
 // ...
 // ...
 ```
+
+- - -
 
 ### Helpme Method
 
