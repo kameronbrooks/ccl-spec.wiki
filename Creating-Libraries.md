@@ -9,7 +9,7 @@ Here is a quick example:
 Vanilla (no custom types):
 
 ```c#
-var matrix = GetMatrix4x4();     // Gets an object reference from a method on the context called GetMatrix4x4
+object matrix = GetMatrix4x4();     // Gets an object reference from a method on the context called GetMatrix4x4
 float x = (float)matrix.a0 + (float)matrix.a0; // have to be cast to float, compiler does not know the type
 ```
 
