@@ -7,6 +7,7 @@
    * [Type Inference](Type-Inference)
    * [Operators](Features---Operators)
       * [Array](Special-Array-Operations)
+   * [Array Indexing](Arrays,-Lists)
    * [Control Statments](Features---Control-Statements)
    * [Static Members](Static-Members)
    * Statements
