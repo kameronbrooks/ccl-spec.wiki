@@ -34,6 +34,8 @@ if(arr == null) {
 }
 ```
 
+- - -
+
 ### While
 
 ```c
@@ -41,9 +43,14 @@ while(true) {
     //...
 }
 ```
+
+- - -
+
 ### Do-While
 
 Not yet supported
+
+- - -
 
 ### For
 
@@ -53,6 +60,10 @@ for(int i = 0; i < x; i += 1) {
 }
 ```
 
+- - -
+
 ### Foreach/For-In/For-of
 
 Not supported
+
+- - -
