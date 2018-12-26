@@ -16,6 +16,8 @@ arr[0];   // Get element at index 0 from array
 ```
 This operation is read or write, the element can be read from and assigned to.
 
+- - -
+
 ### Array
 
 You can also access elements with another array of indices to get or set multiple values in an array
@@ -30,6 +32,8 @@ This operation is read or write, the element can be read from and assigned to.
 
 I will show more interesting uses for this feature later in this page.
 
+- - -
+
 ### .last
 
 You can get the last index of an array by using the `.last` keyword inside the square brackets
@@ -38,6 +42,8 @@ You can get the last index of an array by using the `.last` keyword inside the s
 arr[.last];      // Returns the last element of the array
 arr[.last - 1];  // Returns the second to last element of the array
 ```
+
+- - -
 
 ### Interp Operator
 
@@ -49,6 +55,8 @@ You can use the interp operator `..` to return a list of integers between 2 inte
 -50..50; // Returns an integer array that contains integers -50 though 50
 n..m;    // Returns an integer array that contains integers n though m
 ```
+
+- - -
 
 ### Putting it All Together
 
@@ -94,7 +102,9 @@ Setting the first 2 and last 2 elements in an array to 1
 arr[[0, 1, .last-1, .last]] = 1;
 ```
 
-## Multidimensional Access Syntactic Sugar
+- - -
+
+### Multidimensional Access Syntactic Sugar
 
 You can access 1D arrays as if they are multidimensional arrays by using the multidimensional array access syntax. The multidimensional array accessor is great for working with grids, matrices 
 
@@ -113,5 +123,7 @@ tile[1:8, 0:8] = null; // Set tile at column 1 of 8 row 0 of 8 to null
 tile[1:8, 2] = null; // Set tile at column 1 of 8 row 2 to null, last size can be omitted
 ```
 
+
+- - -
 
 
