@@ -13,6 +13,8 @@ The default supported primitive types are:
 * string
 
 
+- - -
+
 ### Variable Declarations
 
 Variables are defined by specifying the datatype name and then an identifier. 
@@ -48,6 +50,8 @@ i += 1;   // i = 1 + 0;
 return i; // will always return 1
 ```
 
+- - -
+
 ### Object
 
 You can also declare a variable without a predefined type as `object`
@@ -81,6 +85,8 @@ j = ob + ob;   // this is not ok, the compiler does not know the type at compile
 This issue is partially rectified by type inference, which is covered in another section
 
 
+- - -
+
 ### Casting
 You can cast objects and primitives to other primitive types
 
@@ -98,6 +104,8 @@ Vector3 x = (Vector3)([0,0,0]); // ok
 Vector3 y = (Vector3)[0,0,0];   // fails miserably 
 ```
 
+
+- - -
 
 ### Literals
 
@@ -135,8 +143,11 @@ Strings can be surrounded with double or single quotes
 'this is a string'
 ```
 
+- - -
+
 ### Arrays
 
+More Detailed information on Array Indexing on [Array Indexing](Array,-List)
 Arrays are declared by putting brackets after a variable declaration's type. The array bounds must be specified at "compile" time, and cannot be changed while the script is running. The array size must be defined by a numeric constant. Arrays cannot have elements of different types, all elements must be the same type. _Unless you use an object array_ `object[]`
 
 **Valid Array Declaration**
@@ -144,6 +155,7 @@ Arrays are declared by putting brackets after a variable declaration's type. The
 int[10] arr;
 string[100] arr2;
 int[4] arr3 = [0, 1, 2, 3];
+int[] arr3 = [0, 1, 2, 3];   // Size can be omitted, if you are assigning to a new array
 ```
 
 **Invalid Array Declarations**
