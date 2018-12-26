@@ -16,6 +16,8 @@ CCL can **only** do what you want it to do based on the context you pass in.
 
 The very nature of CCL is dangerous because your application is running code that is passed in from elsewhere. The code is untrusted and could be malicious. Since that could be the case, you can limit the amount of influence that a ccl script has by only exposing functions and properties in your application that you feel are safe.
 
+- - -
+
 ### How to Pass a Context to CCL?
 
 First, create a new class:
@@ -52,6 +54,8 @@ compiledScript.SetContext(context);
 compiledScript.function();
 ```
 
+- - -
+
 ### How to Pass Data into a Script?
 
 You can pass variable values in to the script by using the `SetVariable` method of the `CompiledScript` class. This is useful for passing data directly in from the application to the script as a global variable. For this to work, a global variable must exist in the script with the specified identifier.
@@ -67,3 +71,5 @@ compiledScript.SetVariable("col", new Color(1,1,1));
 compiledScript.SetVariable("func" , (Func<object>)(() => { return "lambda"; }));
 
 ``
+
+- - -
