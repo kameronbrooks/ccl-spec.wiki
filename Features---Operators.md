@@ -17,6 +17,8 @@ _(pre increment operators not supported)_
 --x // Not supported
 ```
 
+- - -
+
 ### Arithmetic 
 
 ```x + y``` Addition
@@ -31,11 +33,15 @@ _(pre increment operators not supported)_
 
 ```x % y``` Modulo (the remainder of x / y)
 
+- - -
+
 ### Logic
 
 ```x && y``` And
 
 ```x || y``` Or
+
+- - -
 
 ### Bitwise
 
@@ -44,6 +50,8 @@ _(pre increment operators not supported)_
 ```x | y``` Bitwise Or
 
 ```x ^ y``` Bitwise XOr
+
+- - -
 
 ### Comparison
 
@@ -58,6 +66,8 @@ _(pre increment operators not supported)_
 ```x >= y``` Greater Than or Equal To
 
 ```x <= y``` Less Than or Equal To
+
+- - -
 
 ### Assignment
 
@@ -76,6 +86,8 @@ _(x = x * y)_
 ```x /= y``` Divide and Assign
 _(x = x / y)_
 
+- - -
+
 ### Arrays
 
 ```x[y]``` Array Access
@@ -84,7 +96,9 @@ _(x = x / y)_
 
 ```x !:: arr``` Not-In-Set (return false if array contains element) _New*_
 
-```arr1 := arr2``` Array Copy (copies the contents of arr2 into arr1) _New*_ _Coming Soon_
+```x..y``` Interp (create an inclusive list of integers from x to y) _New*_
+
+- - -
 
 ### Member Access
 
@@ -95,3 +109,5 @@ _(access the property or method 'x' on object 'y')_
 ```y?.x``` Null Conditional Member Access _Not Supported Yet_
 
 _access the property or method 'x' on object 'y' if x exists and is not null. If conditions are not met, the statement is aborted without throwing an exception._
+
+- - -
