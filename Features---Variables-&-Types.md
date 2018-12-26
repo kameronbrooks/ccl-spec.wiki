@@ -147,7 +147,7 @@ Strings can be surrounded with double or single quotes
 
 ### Arrays
 
-More Detailed information on Array Indexing on [Array Indexing](Array,-Lists)
+More Detailed information on Array Indexing on [Array Indexing](Arrays,-Lists)
 
 Arrays are declared by putting brackets after a variable declaration's type. The array bounds must be specified at "compile" time, and cannot be changed while the script is running. The array size must be defined by a numeric constant. Arrays cannot have elements of different types, all elements must be the same type. _Unless you use an object array_ `object[]`
 
