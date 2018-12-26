@@ -6,6 +6,8 @@ var temp = 0; // Correct: has a semi-colon at end
 var temp = 0  // Incorrect: missing semi-colon
 ```
 
+- - -
+
 ### Tabs, Whitespace and Newlines
 
 Newlines and Indentation are recommended for readability, but are not mandatory. All white space is ignored by the lexer. 
@@ -29,6 +31,8 @@ if(x==5) {return x
 ```
 I really don't recommend that last style though...
 
+- - -
+
 ### Comments
 
 Comments begin with `//`and are all line comments
@@ -37,3 +41,5 @@ Comments begin with `//`and are all line comments
 bool notComment = true;
 ```
 Comments are the only place where a newline matters, a newline character ends a comment
+
+- - -
