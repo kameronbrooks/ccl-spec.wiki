@@ -24,6 +24,8 @@ In the first example above, you can create a object by using a method on the con
 
 In the second example, the compiler knows how to directly work with the `Matrix4x4` type, including any custom operators that work on matrix types. All the datatypes of the Matrix4x4 class are known at compile-time, no casts are needed. So this is going to be faster performance-wise and easier to work with in your scripts.
 
+- - -
+
 ## Example Library
 
 For this example, lets say that I want to use the `IntVector2` class. An `IntVector2` is basically just 2 ints `x` and `y`
@@ -108,6 +110,8 @@ public class IntVector2Lib {
 
 Now, lets create custom operators that operate on that type. 
 
+- - -
+
 ### Unary Operators
 
 We are going to create a Unary Operation and a Binary Operation. To do this, we will be using C# Attributes. Look at the syntax for creating a Unary Operation
@@ -155,6 +159,9 @@ ivec.x = 1;
 ivec.y = 1;
 return -ivec;      // will return (-1,-1)
 ```
+
+- - -
+
 ### Binary Functions
 
 That look pretty good, it is still a bit awkward that the components of the IntVector2 Have to be set independently. Lets change that by adding a custom assignment operator. I want to be able to assign an Int32[] array literal to an IntVector2 to assign both elements at once.
@@ -223,4 +230,6 @@ That was a bit verbose, but now we have added an assignment operator to the CCL 
 IntVector2 ivec = [1, 1]; 
 return -ivec;      // will return (-1,-1)
 ```
+
+- - -
 
