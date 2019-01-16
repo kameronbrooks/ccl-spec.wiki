@@ -36,7 +36,7 @@
 
 ## Far-Future
 - [x] Customizable compilation pipeline, this would allow for custom operators and types **(Done 10/18)**
-- [ ] Support for overloaded functions
+- [x] Support for overloaded functions
 - [ ] Dynamic Types, similar to objects in javascript. Kindof like a collection of key value pairs
 
 ## Possible
